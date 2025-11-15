@@ -1,0 +1,40 @@
+body {
+    height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    background-color: crimson;
+    color: blueviolet;
+}
+
+#box {
+    height: 100px;
+    width: 230px;
+    background-color: rgb(187, 183, 183);
+    border-radius: 100px;
+   text-align: center;
+}
+button {
+    cursor: pointer;
+    margin-top: 5px;
+    padding: 12px 24px;        /* ideal height/width behavior */
+    font-size: 16px;           /* clean readable size */
+    border-radius: 20px;        /* modern rounded look */
+    border: none;
+    background: #444;          /* default color */
+    color: white;
+    cursor: pointer;
+    transition: 0.3s ease;     /* smooth animations */
+}
+
+button:hover {
+    background: transparent;   /* transparent on hover */
+    border: 2px solid #444;    /* keep shape visible */
+    color: #444;               /* text changes color */
+}
+
+button:active {
+    transform: scale(0.95);    /* slight click effect */
+}
+
